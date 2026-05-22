@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+**/.vscode/
+**/.claude/scheduled_tasks.lock
+**/.claude/settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific — large/media files
+*.sqlite3
+*.csv
+*.sqlite3-journal
+startup_log.txt
+test_log*.txt
+rx_stdout.txt
+rx_stderr.txt
+
+# Input videos (large, copyrighted)
+**/input/*
+!**/input/.gitkeep
+
+# Output files (generated)
+**/output/*
+!**/output/.gitkeep
+
+# Measurement data (generated)
+**/measurements/data/*
+!**/measurements/data/.gitkeep
+!**/measurements/data/exports/.gitkeep
+
+# FFmpeg binaries (large, can be downloaded)
+**/measurements/tools/ffmpeg/
+
+# Screenshots and reports (generated)
+**/measurements/screenshots/*
+!**/measurements/screenshots/.gitkeep
+**/measurements/reports/*
+!**/measurements/reports/.gitkeep
